@@ -5,6 +5,7 @@ Skills for Claude Code that I use in my own engineering work, shared so you can 
 | Skill | What it does |
 | --- | --- |
 | [pqc-migration](pqc-migration/) | Audits a codebase's cryptography and moves it to post-quantum standards (ML-KEM, ML-DSA, SLH-DSA) in two gates: a read-only audit first, code changes only after you approve the plan. |
+| [humanizer-plus](humanizer-plus/) | Rewrites AI-sounding text so it reads like the writer. Adds story-shape checks for posts and application stories (stated lesson, tidy ending, straight timeline, feelings shown only through the body, no reader or named sources) to [blader/humanizer](https://github.com/blader/humanizer). |
 | [synthetic-panel](synthetic-panel/) | Tests offers, prices, policies or messages on an AI-simulated panel of a target audience, ranks the variants against a baseline and lists the objections to probe in real interviews. |
 
 More skills will be added here over time.
@@ -25,6 +26,6 @@ Claude Code picks the skill up automatically when your request matches its descr
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE). humanizer-plus is adapted from blader/humanizer and keeps its original MIT license in [humanizer-plus/LICENSE](humanizer-plus/LICENSE).
 
 Built by [Augustine (Austin) Chukwu](https://chukwuaugust.tech).
