@@ -1,0 +1,43 @@
+# The variants to test. Keep shared wording identical so only the lever changes.
+# `name` and `terms` are what a reader sees on the dashboard: plain English, no ids.
+# Numbers marked PLACEHOLDER are not decided yet; say so in every output.
+
+question:
+  customer: "How likely are you to sign up for this offer? Answer honestly in your own words."
+
+baselines:
+  customer: V0-today
+
+variants:
+  - id: V0-today
+    audience: customer
+    title: "Today's offer"
+    name: "Today's offer"
+    terms: "$20 a month · 12-month contract · $50 setup fee"   # PLACEHOLDER prices
+    text: |
+      ExampleCo offers a home internet plan.
+      - $20 a month on a 12-month contract.
+      - A one-off $50 setup fee.
+      - Cancel early and you pay the remaining months.
+
+  - id: V1-no-setup-fee
+    audience: customer
+    title: "No setup fee"
+    name: "No setup fee"
+    terms: "$20 a month · 12-month contract · no setup fee"
+    text: |
+      ExampleCo offers a home internet plan.
+      - $20 a month on a 12-month contract.
+      - No setup fee.
+      - Cancel early and you pay the remaining months.
+
+  - id: V2-monthly
+    audience: customer
+    title: "No contract"
+    name: "Month to month"
+    terms: "$24 a month · cancel any time · $50 setup fee"
+    text: |
+      ExampleCo offers a home internet plan.
+      - $24 a month, no contract.
+      - A one-off $50 setup fee.
+      - Cancel any time with no penalty.

@@ -5,6 +5,7 @@ Skills for Claude Code that I use in my own engineering work, shared so you can 
 | Skill | What it does |
 | --- | --- |
 | [pqc-migration](pqc-migration/) | Audits a codebase's cryptography and moves it to post-quantum standards (ML-KEM, ML-DSA, SLH-DSA) in two gates: a read-only audit first, code changes only after you approve the plan. |
+| [synthetic-panel](synthetic-panel/) | Tests offers, prices, policies or messages on an AI-simulated panel of a target audience, ranks the variants against a baseline and lists the objections to probe in real interviews. |
 
 More skills will be added here over time.
 
