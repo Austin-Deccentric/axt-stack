@@ -8,6 +8,7 @@ Skills for Claude Code that I use in my own engineering work, shared so you can 
 | [humanizer-plus](humanizer-plus/) | Rewrites AI-sounding text so it reads like the writer. Adds story-shape checks for posts and application stories (stated lesson, tidy ending, straight timeline, feelings shown only through the body, no reader or named sources) to [blader/humanizer](https://github.com/blader/humanizer). |
 | [spec](spec/) | Spec-driven development in three modes: writes a project constitution (mission, tech stack, standards, roadmap of small phases), specs the next phase on its own branch (requirements, plan, validation), and closes a phase out only when every validation check passes. |
 | [synthetic-panel](synthetic-panel/) | Tests offers, prices, policies or messages on an AI-simulated panel of a target audience, ranks the variants against a baseline and lists the objections to probe in real interviews. |
+| [design-coach](design-coach/) | Coaches a non-designer from app idea to a polished, non-generic UI: interviews you, shows three looks to pick from, locks a `DESIGN.md`, builds one screen, fixes it by how it feels, then polishes and audits. |
 
 More skills will be added here over time.
 
